@@ -1,0 +1,9 @@
+# /Beauz Event Planner & Catering/
+
+Canonical Origin: https://haseeb-demo.github.io/beauz-event-planner-catering
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/beauz-event-planner-catering/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/beauz-event-planner-catering/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/beauz-event-planner-catering/robots.txt): Crawler rules and permissions.
